@@ -6,7 +6,8 @@
 
 Replied in a Dream — a one-line excuse for a late reply, written to
 `/output/entry.txt` by `main.py`. The line is 97 characters, comfortably
-inside the 160-character gate.
+inside the 160-character gate. The excuse: the reply was sent in a
+dream, and the morning was spent waiting to be thanked for it.
 
 ## Run it
 
